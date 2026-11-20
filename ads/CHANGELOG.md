@@ -9,6 +9,29 @@ specific change set, always after a `validate_only` dry run, then re-read to ver
 
 ---
 
+## 2026-11-20 — OCI Data manager connections set up (via Web, Claude in Chrome, approved)
+
+- Deleted the Data manager connection "OCT moudev" (read the whole Leads sheet daily into 7909993886).
+  The action 7909993886 itself still exists (primary, CONVERTED_LEAD goal not biddable) → to remove.
+- Connection **"OCI – Lead Qualifié"** (daily 04:00–05:00 GMT) → new action
+  `conversionActions/7911428583` **"Lead Qualifié (OCI) (1)"**: UPLOAD_CLICKS, QUALIFIED_LEAD, **secondary**,
+  One per click, 90 days, value from file (default 200 MAD). "(1)" added by Google: the removed
+  7883577328 still holds the name.
+- Connection **"OCI – Client Signé"** (daily 17:00–18:00 GMT) → new action
+  `conversionActions/7911442302` **"Client Signé (OCI Sheets)"**: UPLOAD_CLICKS, CONVERTED_LEAD, **secondary**,
+  One per click, 90 days, value from file (default 3000 MAD).
+- Mapping both: Conversion_Time → date/time (with time zone), Google_Click_ID → GCLID,
+  Conversion_Value / Conversion_Currency → value / currency; everything else empty.
+- Verified via API: bidding unchanged (only CONTACT + SUBMIT_LEAD_FORM goals biddable, account + 3 enabled
+  campaigns; QUALIFIED_LEAD / CONVERTED_LEAD not biddable).
+- First lead in the file: MDP-HYQY (click 2026-11-19, qualified, 200 MAD) — check it lands after the next import.
+- **Removed (via API, approved, `validate_only` dry run OK, re-read verified):** `7909993886`
+  "OCT moudev - All records from OCT moudev" and `7909897569` "Client Signé (OCI)" — 0 conversions ever.
+  Enabled actions now: Contact-from-moudev + Formulaire Devis (primary), Lead Qualifié (OCI) (1) +
+  Client Signé (OCI Sheets) (secondary).
+
+---
+
 ## 2026-11-19 / 20 — Data manager Sheets import attempt (via Web, Mourad)
 
 - Old Uploads → Schedules route is gone; Data manager is the only Sheets import.
