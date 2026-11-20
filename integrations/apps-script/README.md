@@ -52,17 +52,55 @@ never blocks the lead from being logged.
 
 ## Status values
 
-| status | meaning | OCI value (MAD) |
+| status | meaning | sent to Google Ads |
 | --- | --- | --- |
 | `new` | just arrived (default) | — |
-| `qualified` | real prospect confirmed in WhatsApp | 200 |
-| `devis-envoye` | quote sent | 500 |
-| `client` | signed | 3000 |
-| `perdu` | dead lead | — |
+| `lost` | not interested / dead lead | — |
+| `qualified` | real prospect confirmed in WhatsApp | "Lead Qualifié (OCI)" 200 |
+| `devis-envoye` | quote sent | "Lead Qualifié (OCI)" 500 |
+| `client` | signed — **type the deal amount in `dealValue`** | "Lead Qualifié (OCI)" 500 + "Client Signé (OCI)" = `dealValue` (3000 if empty) |
 
-Values are tunable in `CONFIG.OCI_VALUES`. Only rows with an OCI-mapped
-status **and** a `gclid` **and** `conversionUploaded` ≠ TRUE are exported —
-WhatsApp taps that never qualify are never sent to Google Ads.
+Two stages, each sent once: `conversionUploaded` flags the qualified-lead line,
+`clientUploaded` flags the signed-deal line. So a lead marked `qualified` this
+week and `client` next month sends the sale next month too. Clicks older than
+90 days are skipped (Google would reject them). Values are tunable in `CONFIG`.
+
+After pasting a new version, run `setupSheet` once from the editor: it adds the
+`dealValue` / `clientUploaded` headers at the end and a status dropdown.
+
+## Automatic upload (Google Ads Data manager)
+
+Google removed Goals → Conversions → Uploads → Schedules (the page now says
+"use Data Manager"). A Data manager Google Sheets import links **one file to
+one new conversion action** and reads only the **first tab**, so the script
+writes two small one-tab spreadsheets, holding only click ID, time, value and
+currency (no names, no phones):
+
+| File | Content | Data manager action |
+| --- | --- | --- |
+| **OCI – Lead Qualifié** | statuses qualified / devis-envoye / client | "Lead Qualifié" (200 / 500 MAD) |
+| **OCI – Client Signé** | status client, value = `dealValue` | "Client Signé" (deal amount) |
+
+Setup, once:
+
+1. Run `setupOciFiles` from the editor: it creates both files (IDs saved in
+   Script properties), fills them and logs their links. Running it again
+   never creates duplicates.
+2. Run `installDailySync` (if not done yet): hourly trigger that refreshes both
+   files with every eligible line of the last 90 days.
+3. In Google Ads → Data manager → + Connect product → Google Sheets → direct
+   connection → Conversions → Offline conversions → pick ONE file. Map
+   Conversion date/time ← `Conversion_Time` (format "with time zone"),
+   GCLID ← `Google_Click_ID`, Value ← `Conversion_Value`, Currency ←
+   `Conversion_Currency`, everything else None → "Create an offline
+   conversion action". Repeat for the other file.
+4. Check the new actions are **secondary** and their goals not biddable
+   (creating an action makes its goal biddable at account level).
+
+Data manager remembers a file's columns: after changing a file, restart the
+connection flow from scratch, not with Back. Google ignores lines it already
+imported (same click, action and time), so re-reading everything never
+double-counts. The manual export URL below still works as a fallback.
 
 ## Export URL
 
@@ -70,6 +108,7 @@ WhatsApp taps that never qualify are never sent to Google Ads.
 <APPS_SCRIPT_URL>?action=oci&token=<ADMIN_TOKEN>
 ```
 
+Add `&preview=1` to look at the file without marking anything as uploaded.
 Bookmark it. It downloads `oci-export-YYYYMMDD-HHmm.csv` in the exact format
 Google Ads expects:
 

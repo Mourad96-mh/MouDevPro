@@ -9,6 +9,37 @@ specific change set, always after a `validate_only` dry run, then re-read to ver
 
 ---
 
+## 2026-11-19 / 20 — Data manager Sheets import attempt (via Web, Mourad)
+
+- Old Uploads → Schedules route is gone; Data manager is the only Sheets import.
+- First connection read the whole "OCT moudev" file and auto-created
+  `conversionActions/7909993886` "OCT moudev - All records from OCT moudev" (UPLOAD_CLICKS, CONVERTED_LEAD,
+  **primary**, default value 1). No bidding impact (CONVERTED_LEAD goal not biddable). To remove, with its connection.
+- Plan: one connection per file ("OCI – Lead Qualifié", "OCI – Client Signé", created by the Apps Script),
+  each creating its own action, kept secondary; then remove the unused 7883577328 + 7909897569 (0 conversions ever).
+- API read 11-20: Contact-from-moudev 63 conv / 30 days; **Formulaire Devis 0 conv / 30 days** (to check in GA4).
+
+---
+
+## 2026-11-19 — Conversions: OCI goals out of bidding, "Client Signé (OCI)" created (via API, approved)
+
+- **Goal "Qualified lead" no longer biddable** at account level (`customerConversionGoals/QUALIFIED_LEAD~WEBSITE`)
+  and on the 5 campaigns (3 enabled + 2 paused). It had 0 primary actions since 11-07 → "Misconfigured" warning.
+  No bidding impact (the goal was empty). Turn it back on with the OCI actions as primary when moving to value bidding.
+- **"Client Signé (OCI)" created**: `conversionActions/7909897569`, UPLOAD_CLICKS, category CONVERTED_LEAD,
+  secondary, One per click, 90 days, value from upload (default 3000 MAD). Fed by the Apps Script stage 2
+  (real `dealValue`). Its auto-created goal `CONVERTED_LEAD~WEBSITE` (biddable by default) was set not biddable
+  too, to avoid the same warning.
+
+Bidding unchanged: primary = Contact-from-moudev (WhatsApp/phone, 100) + Formulaire Devis (200).
+Dry runs (`validate_only`) OK, applied as atomic batches, re-read: all live.
+
+Also 11-19 (diagnosis, no account change): DIY search terms ≈ 33% of 90-day spend and ≈ 47% of conversions
+(WhatsApp taps from people who want to build a site themselves). Negatives proposed, waiting on broad vs phrase.
+Planned 11-13 Casablanca tCPA 100 → 85 cancelled (would push more cheap DIY taps).
+
+---
+
 ## 2026-11-07 — Conversions: form action created, bidding = WhatsApp + phone + form (via API, approved)
 
 - **"Formulaire Devis" created** (by Mourad in the UI): `conversionActions/7893878042`, Submit lead form,

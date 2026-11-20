@@ -87,10 +87,13 @@ turned real. In the Sheet, find the lead's ref and set `status`:
 | status | meaning | value reported to Google |
 | --- | --- | --- |
 | `new` | just arrived (default) | — |
+| `lost` | not interested | — |
 | `qualified` | real prospect confirmed | 200 MAD |
 | `devis-envoye` | quote sent | 500 MAD |
-| `client` | signed | 3 000 MAD |
-| `perdu` | dead lead | — |
+| `client` | signed | 500 MAD + **the real deal amount** typed in `dealValue` (sent as "Client Signé (OCI)") |
+
+The deal amount is what teaches Google which searches bring big clients:
+a 15 000 DH e-commerce and a 3 000 DH vitrine must not look the same.
 
 The Apps Script stamps `statusUpdatedAt` automatically when you edit the
 status — Google requires the conversion time to be AFTER the click time.
