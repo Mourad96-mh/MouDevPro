@@ -50,7 +50,9 @@ const buildServices = (city) => [
   },
 ];
 
-const ServicesSection = ({ cityName = "Maroc", services }) => {
+// linkEcommerce: adds a keyword link from the e-commerce card to /ecommerce.
+// Opt-in so the homepage (frozen until the 2026-12-08 GSC re-check) is unchanged.
+const ServicesSection = ({ cityName = "Maroc", services, linkEcommerce = false }) => {
   const { track, WA_URL } = useConversion();
   const items = services || buildServices(cityName);
   const inCity = cityName === "Maroc" ? "au Maroc" : `à ${cityName}`;
@@ -73,6 +75,13 @@ const ServicesSection = ({ cityName = "Maroc", services }) => {
             <h3 className="tertiary-heading">{s.title}</h3>
             <p className="casablanca-service-price">{s.price}</p>
             <p className="text sl-mb">{s.desc}</p>
+            {linkEcommerce && s.id === "ecommerce" && (
+              <p className="text sl-mb">
+                <Link to="/ecommerce" className="inline-link">
+                  Création de site e-commerce {inCity} : offre et boutiques réalisées →
+                </Link>
+              </p>
+            )}
             <ul className="casablanca-service-features">
               {s.features.map((f, i) => (
                 <li key={i}>

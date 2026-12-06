@@ -222,7 +222,7 @@ const FreelancePage = () => {
         </div>
       </section>
 
-      <ServicesSection cityName="Maroc" />
+      <ServicesSection cityName="Maroc" linkEcommerce />
 
       {/* Freelance vs Agence */}
       <section id="freelance" className="city-compare home">

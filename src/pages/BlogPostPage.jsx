@@ -248,6 +248,19 @@ const BlogPostPage = () => {
 
             <h1 className="heading--primary blog-post__h1">{post.title}</h1>
 
+            {/* Answer-first summary: the block AI Overviews / ChatGPT quote. */}
+            {post.summary && (
+              <aside className="blog-summary" aria-label={isEn ? "In short" : "En bref"}>
+                <p className="blog-summary__label">{isEn ? "In short" : "En bref"}</p>
+                <p className="blog-summary__text">{post.summary.text}</p>
+                {post.summary.link && (
+                  <Link to={post.summary.link.to} className="blog-summary__link">
+                    {post.summary.link.text} →
+                  </Link>
+                )}
+              </aside>
+            )}
+
             <img
               src={post.image}
               alt={post.imageAlt}

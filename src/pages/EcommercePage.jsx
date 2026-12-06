@@ -3,6 +3,7 @@ import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { HiCheck, HiMiniPhone } from "react-icons/hi2";
 import Footer from "../components/layout/Footer";
+import Portfolio from "../components/sections/Portfolio";
 import useConversion from "../hooks/useConversion";
 import { useCityContext } from "../context/CityContext";
 
@@ -205,9 +206,13 @@ const EcommercePage = () => {
           <div className="city-context-text">
             <p className="text sl-mb">
               Le <strong>site e-commerce au Maroc</strong> est devenu incontournable.
-              Avec plus de 20 millions d'internautes marocains et une adoption du
-              paiement en ligne en pleine croissance, vendre sur internet n'est plus
-              une option — c'est une nécessité pour rester compétitif.
+              Avec 35,5 millions d'internautes marocains et 18 milliards de
+              dirhams de paiements en ligne par carte en 2025 (voir mes{" "}
+              <Link to="/blog/statistiques-web-maroc-2026">
+                statistiques du web au Maroc
+              </Link>
+              ), vendre sur internet n'est plus une option — c'est une nécessité
+              pour rester compétitif.
             </p>
             <p className="text sl-mb">
               Je crée des <strong>boutiques en ligne professionnelles</strong> pour
@@ -355,6 +360,14 @@ const EcommercePage = () => {
           </Link>
         </div>
       </section>
+
+      {/* Proof — the real stores. The page had none, while 4 live WooCommerce
+          shops exist in the portfolio (2026-11-27). */}
+      <Portfolio
+        tagPrefix="E-commerce"
+        heading="Boutiques en ligne que j'ai créées au Maroc"
+        intro="Maison Déco, Nuance Art, Sweettools, Pour Bébés : des commerçants marocains qui vendent en ligne chaque jour, avec paiement à la livraison et envoi partout au Maroc. J'ai créé chaque boutique moi-même, du design à la mise en ligne."
+      />
 
       {/* City sections — boutique en ligne Casablanca / Rabat / Marrakech */}
       <section id="villes" className="home container">

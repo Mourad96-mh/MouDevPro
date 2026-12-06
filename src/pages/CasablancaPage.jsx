@@ -239,7 +239,7 @@ const CasablancaPage = () => {
         </ul>
       </section>
 
-      <ServicesSection cityName="Casablanca" />
+      <ServicesSection cityName="Casablanca" linkEcommerce />
 
       {/* Freelance vs Agence */}
       <section className="city-compare home">

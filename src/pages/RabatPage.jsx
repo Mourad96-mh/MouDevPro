@@ -308,7 +308,7 @@ const RabatPage = () => {
         </div>
       </section>
 
-      <ServicesSection cityName="Rabat" />
+      <ServicesSection cityName="Rabat" linkEcommerce />
 
       {/* Freelance vs Agence */}
       <section className="city-compare home">

@@ -246,7 +246,12 @@ const MarrakechPage = () => {
             <p className="text sl-mb">
               Je crée aussi des sites web pour les commerces, artisans, agences de voyage et
               PME de Marrakech — même qualité, même réactivité, contact direct avec le
-              développeur.
+              développeur. Vous vendez de l'artisanat, de la décoration ou des produits du
+              terroir ? Voyez ma{" "}
+              <Link to="/ecommerce" className="inline-link">
+                création de site e-commerce à Marrakech
+              </Link>{" "}
+              : boutique bilingue, paiement CMI, PayPal et à la livraison.
             </p>
             <p className="text sl-mb">
               <strong>Hotel website design Morocco:</strong> I build professional hotel

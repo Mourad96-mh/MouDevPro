@@ -126,15 +126,22 @@ const PortfolioCard = ({ project, index }) => {
   );
 };
 
-const Portfolio = () => {
+// `tagPrefix` narrows the grid to one kind of project (e.g. "E-commerce" on
+// /ecommerce); `heading` replaces the generic translated H2 and `intro` adds a
+// paragraph under it.
+const Portfolio = ({ tagPrefix, heading, intro } = {}) => {
   const { t } = useTranslation();
   const [ref, inView] = useInView(0.1);
+  const projects = tagPrefix
+    ? PROJECTS.filter((p) => p.tag.startsWith(tagPrefix))
+    : PROJECTS;
 
   return (
     <section id="portfolio" className={`portfolio container${inView ? " portfolio--visible" : ""}`} ref={ref}>
-      <h2 className="secondary-heading center-text lg-mb">{t("portfolio.h2")}</h2>
+      <h2 className="secondary-heading center-text lg-mb">{heading || t("portfolio.h2")}</h2>
+      {intro && <p className="text center-text lg-mb">{intro}</p>}
       <div className="portfolio__grid">
-        {PROJECTS.map((project, i) => (
+        {projects.map((project, i) => (
           <PortfolioCard key={project.url} project={project} index={i} />
         ))}
       </div>

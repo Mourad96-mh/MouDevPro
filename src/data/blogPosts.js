@@ -12,6 +12,7 @@ export const blogPosts = [
     excerpt: "Le prix d'un site web au Maroc varie entre 2 000 et 20 000 DH selon le prestataire et les fonctionnalités. Voici les chiffres réels pour 2026, sans langue de bois.",
     readTime: "6 min",
     keywords: ["prix site web maroc", "tarif site web maroc", "coût création site web maroc", "devis site web maroc"],
+    summary: {"text":"Au Maroc, un site web professionnel coûte 2 000 à 4 000 DH chez un développeur freelance qualifié, 5 000 à 15 000 DH dans une agence locale et plus de 10 000 DH dans une agence internationale. Pour un site e-commerce, comptez 3 000 à 12 000 DH selon le catalogue. Un bon devis inclut toujours l'hébergement, le nom de domaine et le certificat SSL.","link":{"to":"/tarifs","text":"Voir mes tarifs détaillés"}},
     content: [
       {
         type: "p",
@@ -151,6 +152,7 @@ export const blogPosts = [
     excerpt: "Le marché marocain compte des centaines de développeurs web freelance. Voici les 5 critères essentiels pour faire le bon choix et éviter les mauvaises surprises.",
     readTime: "5 min",
     keywords: ["choisir développeur web maroc", "critères développeur web maroc", "freelance ou agence web maroc"],
+    summary: {"text":"Pour bien choisir un développeur web au Maroc, vérifiez 5 critères : un portfolio de sites réels que vous pouvez visiter, des tarifs et délais écrits, la propriété complète de votre site (domaine et hébergement à votre nom), une réponse rapide sur WhatsApp, et le paiement après livraison. Fuyez les prix sous 1 000 DH et les acomptes de 100 %.","link":{"to":"/developpeur-web-freelance-maroc","text":"Travailler avec un développeur web freelance au Maroc"}},
     content: [
       {
         type: "p",
@@ -301,6 +303,7 @@ export const blogPosts = [
     excerpt: "Votre hôtel ou riad paye 15 à 25% de commission à Booking.com sur chaque nuit. Un site web professionnel avec réservation directe règle ce problème. Voici comment.",
     readTime: "7 min",
     keywords: ["site web hôtel marrakech", "riad website marrakech", "hotel website design morocco", "site web riad marrakech"],
+    summary: {"text":"Un site web avec réservation directe permet à un hôtel ou un riad de Marrakech de ne plus payer 15 à 25 % de commission à Booking.com sur chaque nuit réservée en direct. Il doit être multilingue (au minimum français et anglais), rapide sur mobile et proposer la réservation en ligne. Comptez dès 4 990 DH, livré en 2 à 4 semaines.","link":{"to":"/marrakech","text":"Création de site web pour hôtels et riads à Marrakech"}},
     content: [
       {
         type: "p",
@@ -451,6 +454,7 @@ export const blogPosts = [
     excerpt: "Faire appel à un freelance pour la création de votre site web au Maroc, c'est choisir la rapidité, la transparence et un interlocuteur unique. Voici ce que ça change concrètement.",
     readTime: "5 min",
     keywords: ["freelance creation site web maroc", "développeur web freelance maroc", "freelance développeur web", "freelance web maroc"],
+    summary: {"text":"Un freelance crée votre site web au Maroc plus vite et moins cher qu'une agence : site vitrine de 2 000 à 4 000 DH livré en 7 à 10 jours, boutique e-commerce de 3 000 à 8 000 DH. Vous parlez directement avec la personne qui développe votre site, sans chef de projet ni intermédiaire.","link":{"to":"/developpeur-web-freelance-maroc","text":"Développeur web freelance au Maroc"}},
     content: [
       {
         type: "p",
@@ -586,6 +590,7 @@ export const blogPosts = [
     excerpt: "Vous êtes à Casablanca et vous cherchez à créer un site web professionnel ? Prix réels, délais, différences entre freelance et agence — tout ce qu'il faut savoir pour bien choisir.",
     readTime: "6 min",
     keywords: ["création site web casablanca", "développeur web casablanca", "site web casablanca", "website design casablanca", "web developer casablanca"],
+    summary: {"text":"À Casablanca, un site vitrine coûte 2 000 à 4 000 DH chez un freelance qualifié, contre 8 000 à 20 000 DH dans une agence locale. Un site e-commerce coûte 3 000 à 8 000 DH en freelance, contre 15 000 à 40 000 DH en agence. Délai : 7 à 15 jours avec un freelance, 1 à 3 mois avec une agence.","link":{"to":"/casablanca","text":"Création de site web à Casablanca"}},
     content: [
       {
         type: "p",
@@ -707,6 +712,7 @@ export const blogPosts = [
     excerpt: "Créer une boutique en ligne au Maroc en 2026 : prix réels, choix de la plateforme, intégration du paiement CMI, délais et pièges à éviter. Tout ce qu'il faut savoir avant de se lancer.",
     readTime: "7 min",
     keywords: ["site e-commerce maroc", "boutique en ligne maroc", "site e-commerce casablanca", "creation site e-commerce maroc", "paiement en ligne maroc cmi"],
+    summary: {"text":"Créer un site e-commerce au Maroc coûte 3 000 à 8 000 DH chez un freelance (10 000 à 30 000 DH en agence), pour une mise en ligne en 7 jours à 4 semaines. WooCommerce convient à la plupart des PME marocaines car il n'impose pas d'abonnement mensuel. Proposez au minimum le paiement par carte CMI et le paiement à la livraison.","link":{"to":"/ecommerce","text":"Création de site e-commerce au Maroc"}},
     content: [
       {
         type: "p",
@@ -843,6 +849,7 @@ export const blogPosts = [
     excerpt: "Wix, Shopify, WordPress.com — créer son site soi-même semble gratuit. Mais entre le temps passé, les abonnements à vie et le SEO limité, le calcul est rarement bon. Voici le comparatif honnête.",
     readTime: "6 min",
     keywords: ["créer un site web maroc", "comment créer un site web", "créer son site web soi-même", "website builder maroc", "wix ou développeur"],
+    summary: {"text":"Créer son site avec Wix, Squarespace ou Shopify semble gratuit, mais l'abonnement professionnel coûte environ 6 000 à 28 000 DH sur 3 ans, sans compter 30 à 60 heures de votre temps et un référencement limité. Un développeur freelance coûte 2 000 à 4 000 DH, une seule fois. Faites-le vous-même pour un test ; faites-le faire si le site doit rapporter des clients.","link":{"to":"/tarifs","text":"Comparer avec mes tarifs"}},
     content: [
       {
         type: "p",
@@ -970,6 +977,7 @@ export const blogPosts = [
     excerpt: "Création, hébergement, frais CMI, maintenance : le vrai budget d'une boutique en ligne au Maroc en 2026, poste par poste — freelance, agence et plateformes SaaS comparés.",
     readTime: "6 min",
     keywords: ["prix site e-commerce maroc", "combien coûte un site e-commerce maroc", "prix boutique en ligne maroc", "coût site e-commerce maroc", "devis site e-commerce maroc"],
+    summary: {"text":"La création d'un site e-commerce au Maroc coûte 3 000 à 8 000 DH chez un freelance et 10 000 à 30 000 DH en agence. Il faut ensuite compter environ 600 à 1 150 DH par an d'hébergement et de nom de domaine pour une boutique WooCommerce, contre 3 500 à 9 500 DH par an d'abonnement sur Shopify.","link":{"to":"/ecommerce","text":"Voir mon offre site e-commerce"}},
     content: [
       {
         type: "p",

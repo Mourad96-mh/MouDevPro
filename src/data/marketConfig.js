@@ -227,9 +227,13 @@ marketConfig.europe = {
   priceNumeric: { vitrine: "199", ecommerce: "299" },
   keywords:
     "web development morocco, web app development morocco, software development morocco, nearshore web development morocco, outsource web development to morocco, offshore web developer morocco, app development casablanca, custom software development morocco, react developer morocco, freelance web developer morocco, web development agency alternative, white label web development morocco",
-  metaTitle: "Web & App Development in Morocco — Nearshore for Europe | MouDEV",
+  // 2026-11-27: GSC (10-28 → 11-25) — position 5–10 for "nearshore / offshore
+  // app development agency morocco" from BE/CH/CA, ~470 impr., 0 clicks.
+  // Searchers say "agency": title answers it as the agency alternative (we stay
+  // freelance — CLAUDE.md §2), description mirrors "nearshore or offshore".
+  metaTitle: "Nearshore Web & App Development Morocco | Agency Alternative",
   metaDescription:
-    "Nearshore web & app development in Morocco for European companies: React, Node.js, WordPress. Same time zone, EUR pricing, pay after delivery. Free quote in 24h.",
+    "Nearshore or offshore app development agency in Morocco? Work directly with the developer: CET time zone, fixed € quote, pay after delivery. Quote in 24h.",
   h1: "Web & App Development in Morocco — Your Nearshore Developer for Europe",
   heroSub:
     "European companies, startups and agencies: I build your web applications, websites and online shops from Casablanca — in your time zone, in English or French, at a fraction of Western European rates. You work directly with the developer, and you pay after delivery.",
