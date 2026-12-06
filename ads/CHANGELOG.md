@@ -9,6 +9,80 @@ specific change set, always after a `validate_only` dry run, then re-read to ver
 
 ---
 
+## 2026-12-06 — Marrakech tCPA 38 → 80, "agence web casablanca" added (via API, approved)
+
+Why: `2026-12/performance-review-2026-12-06.md` §9. Validate-only dry run passed first; verified after.
+- **creation-website-marrakech** (`campaigns/23821500404`): Maximize conversions target CPA **38 → 80 MAD**.
+  tCPA 38 had choked delivery (8 impressions 12-03 → 12-05); "creation site web marrakech" ≈ 590 searches/month.
+- **Creation-site-web › creation-site-web-casablanca** (`adGroups/196306245539`): keyword **[agence web casablanca]**
+  EXACT added (`adGroupCriteria/196306245539~308635727999`), ≈ 720 searches/month, was not covered. Status: under review, eligible.
+- Mourad's own changes seen in change history: 12-03 Marrakech + Maroc-autres-villes re-enabled (mobile app);
+  12-04 negatives added on Casa, Rabat, autres-villes (mobile app).
+- Re-check 2026-12-13: Marrakech impressions/CPA, new keyword QS + search terms.
+
+---
+
+## 2026-11-25 — New campaign "Maroc-autres-villes" created PAUSED (via API + Web/Chrome, approved)
+
+Plan: [`2026-11/maroc-autres-villes-draft-2026-11-25.md`](2026-11/maroc-autres-villes-draft-2026-11-25.md).
+Mourad approved: 5 cities, 60 MAD/day, prices kept in ads (no competitor shows a price in its ads). Each batch dry-run first.
+
+- `campaigns/24549124694` **Maroc-autres-villes**, status **PAUSED**, budget `campaignBudgets/16107995276` 60 MAD/day,
+  Google Search only (no partners, no Display), Presence.
+- Bidding: created as Manual CPC (API tool has no Max-conversions field), switched to **Maximize conversions, no target**
+  in the Ads UI via Chrome. Goals: account default (Contacts + Submit lead forms).
+- Locations: Tangier 1009987, Fes 1029462, Agadir 1009973, Oujda 1009983, El Jadida 1029459. Languages fr/ar/en.
+  Desktop −100%, tablet −100%. Schedule 07:00–24:00 daily.
+- 432 campaign negatives: Casablanca list minus its tanger/fes/fès/agadir/oujda/meknes negatives, plus phrase
+  casablanca, casa, rabat, marrakech, kenitra, salé, temara, mohammedia. Checked: none blocks the new keywords.
+- 6 ad groups (Tanger, Agadir, Fès, Oujda, El Jadida, Maroc), 62 keywords (exact + phrase), 6 RSAs → homepage,
+  H1 "Création Site Web {Ville}" pinned, under review at creation.
+- 16 assets linked (Casa campaign's, minus the /casablanca#contact sitelink). Text asset automation OPTED_OUT, AI Max off.
+
+**ENABLED 2026-11-25 on Mourad's "go"** (via API, dry run OK): status ENABLED, serving, primary status LEARNING
+(bid strategy learning); UI shows "Eligible (Learning)". The 6 RSAs were still under review at enabling.
+
+**Bidding → Manual CPC (2026-11-25, via Web/Chrome, approved).** Mourad challenged Maximize conversions; research
+(Search Engine Land, Google help: Max conv. spends the full budget and may test very high CPCs; budget should be ≥10× tCPA)
+→ Manual CPC for 3–4 weeks, then Max conversions once ≥15 conv/30 days, then tCPA ~80.
+In between, the campaign had been switched to Maximize clicks with a 6 MAD cap (not by Claude; not yet in change history) → replaced.
+Ad group max CPC: Tanger 12 · Agadir 8 · Fès 8 · Oujda 6 · El Jadida 6 · Maroc 10 MAD (were 0.01 by default). Verified via API.
+Day-7 rule: +2 MAD where impressions but no clicks; lower where CPC is high.
+
+**Limited to 3 cities (2026-11-25, via API, Mourad's instruction, dry run OK, checked in Chrome):** locations Oujda 1009983
+and El Jadida 1029459 removed → targets Tanger, Agadir, Fès only. Ad groups Oujda + El Jadida PAUSED (not removed).
+Active ad groups: Tanger 12, Agadir 8, Fès 8, Maroc 10 MAD (generic group now only reaches people in the 3 cities).
+
+**Location exclusions added (2026-11-25, via API, Mourad's instruction, dry run OK, checked in Chrome):** 13 locations covered
+by the other campaigns excluded: Casablanca 1009974, Mohammedia 1009981, Bouskoura 9073693, Nouaceur 9073699, Berrechid 1029457,
+Dar Bouazza 9242353, Ain Harrouda 9073689, Tit Mellil 9239359, Rabat 1009984, Salé 1009985, Témara 9073703, Kénitra 1009977,
+Marrakech 1009979. Exclusion type: Presence.
+
+---
+
+## 2026-11-25 — DIY + city negatives, new locations, Marrakech restarted (via API, approved)
+
+Basis: [`2026-11/lead-drop-diagnosis-2026-11-25.md`](2026-11/lead-drop-diagnosis-2026-11-25.md). Dry runs (`validate_only`) OK,
+applied, re-read via API (46/46 negatives, 8/8 locations), campaign list checked in the Ads UI (Chrome).
+
+- **DIY negatives (phrase unless noted):** Casablanca: créer, creer, wordpress com, store labs, website creator, [site web].
+  Rabat: comment, créer, creer, store labs, website creator, [site web]. Marrakech: comment, créer, creer, site123,
+  website builder, website creator, wordpress com, store labs, [site web]. (Casa already had comment, gratuit, site123, website builder.)
+- **City-name negatives (phrase), against cross-city bleed:** Casablanca: rabat, marrakech, kenitra, salé, temara, tanger,
+  fes, fès, agadir, meknes, oujda. Rabat: casablanca, casa, marrakech, tanger, fes, fès, agadir. Marrakech: casablanca, casa,
+  rabat, tanger, fes, fès, agadir.
+- **Locations added:** Creation-site-web + Mohammedia 1009981, Bouskoura 9073693, Nouaceur 9073699, Berrechid 1029457,
+  Dar Bouazza 9242353, Ain Harrouda 9073689, Tit Mellil 9239359. creation-site-web-rabat + Kenitra 1009977.
+- **creation-website-marrakech** (paused since July): location option Presence or interest → **Presence**; budget 150 → **80 MAD/day**;
+  status **ENABLED** (UI: Eligible). Unchanged: tCPA 38, keywords → /marrakech, Casa + Rabat excluded as locations.
+  Mourad: the May–July run brought some real clients.
+- UI shows Casa + Rabat "Limited by search volume" (confirms volume, not budget, is the constraint).
+
+Next: "Maroc – autres villes" campaign (one ad group per city), ad text to be approved first. Review 2026-12-02:
+Marrakech spend vs tCPA 38, DIY share in search terms, suburb clicks in the location report.
+
+---
+
 ## 2026-11-20 — OCI Data manager connections set up (via Web, Claude in Chrome, approved)
 
 - Deleted the Data manager connection "OCT moudev" (read the whole Leads sheet daily into 7909993886).

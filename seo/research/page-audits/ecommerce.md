@@ -64,3 +64,28 @@ topical coverage tends to reward pages that answer many adjacent questions.
 4. **Do not change the slug or the `#ecommerce` anchor** — four active Ads keywords and §10
    protects the anchor.
 5. Re-measure in 4 weeks. Baseline: 218 impressions, 3 clicks, position 25.45.
+
+---
+
+## Update 2026-11-27
+
+**Baseline (GSC 10-28 → 11-25):** 841 impressions, 4 clicks, avg position 29.6. Biggest queries:
+`création site e-commerce maroc` (99 impr., pos 22), `ecommerce maroc` (121, pos 17),
+`création site e-commerce casablanca` (59, pos 23), `site e commerce maroc` (71, pos 24),
+`creation site e commerce marrakech` (30 + 26, pos 22–31). The blog guide outranks this page on
+`creation e-commerce maroc` (12.8 vs 25) — mild cannibalisation, the guide links here already.
+
+**Diagnosis:** copy and FAQ were already complete (COD, Shopify vs WooCommerce, steps, cities).
+What was missing: **proof** (0 of the 4 live e-commerce stores shown) and **contextual links**
+(Rabat, Marrakech, Freelance pages had none; only the nav, Casablanca and blog posts linked here).
+
+**Applied:**
+- Portfolio filtered to `E-commerce*` (Maison Déco, Nuance Art, Sweettools, Pour Bébés) with H2
+  "Boutiques en ligne que j'ai créées au Maroc" — `Portfolio` got `tagPrefix` / `heading` / `intro` props.
+- Keyword link from the e-commerce service card on /casablanca, /rabat, /developpeur-web-freelance-maroc
+  (`ServicesSection linkEcommerce`; homepage deliberately untouched — freeze until 12-08).
+- /marrakech: contextual link "création de site e-commerce à Marrakech".
+- Stat corrected 20 M → 35,5 M internautes + 18 Md DH, linked to the stats article (was inconsistent with it).
+- Title/H1/slug unchanged (Ads alignment, §10).
+
+**Re-measure:** ~2026-12-27.
