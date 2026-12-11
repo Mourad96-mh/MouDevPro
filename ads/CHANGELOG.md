@@ -9,6 +9,24 @@ specific change set, always after a `validate_only` dry run, then re-read to ver
 
 ---
 
+## 2026-12-11 (4) — Portfolio bid strategy for Casa + Rabat + Marrakech (via API, approved)
+
+Why: `2026-12/structure-benchmark-2026-12-11.md` §3.3 (Rabat ~17 and Marrakech ~1 conv./month are too thin to learn alone;
+a portfolio pools conversion data without restructuring). Mourad: "apply the shared bid strategy". Validate-only OK, applied
+as one atomic batch, verified via GAQL.
+- **Created** portfolio `Portfolio - Max conv - sites web (Casa/Rabat/Marrakech)` (12384877347): MAXIMIZE_CONVERSIONS,
+  target CPA **100 MAD**.
+- **Attached:** Creation-site-web 23813215636 (was own Max conv. tCPA 100 → unchanged target), creation-site-web-rabat
+  23807542767 (was tCPA 80 → 100, looser), creation-website-marrakech 23821500404 (was tCPA 80 → 100).
+  Reason for 100: Casa = ~77% of spend; 90-day blended CPA of the three ≈ 83 MAD (Casa 93, Rabat 59, Marrakech 69).
+- Budgets unchanged (400 / 200 / 80 per day, still separate). google-ads-casa and Maroc-autres-villes not touched
+  (Max clicks; both show LIMITED_BY_CPC_BID_CEILING).
+- Rollback: set each campaign back to its own Max conversions (tCPA 100 / 80 / 80) and remove the portfolio.
+- Expect a learning period of ~1–2 weeks. Watch at the 12-18 check: Rabat CPA (was 59) and CPC must not jump; if Rabat
+  CPA > 90 for 2 weeks, take Rabat back out.
+
+---
+
 ## 2026-12-11 (3) — New ad group "prix-devis" in Creation-site-web (via API, approved)
 
 Why: `2026-12/prix-devis-ad-group-draft-2026-12-11.md` (phrase "prix/devis site web casablanca" mostly matched city searches
