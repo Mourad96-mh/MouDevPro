@@ -58,6 +58,7 @@ one such set (`ads/search-terms-*.csv`, see below). Don't add more.
 | `*-2026-06-19.csv` | ~90 days to 2026-06-19 | The evidence base for `seo/research/data-insights.md`. Was undated until the 2026-08-14 reorganisation; the date comes from that file's own header. |
 | `*-2026-08-13.csv` + `snapshot-2026-08-13.md` | 2026-07-15 → 2026-08-11 | 28 days, ending 2 days back — GSC is incomplete for the most recent ~48h. Basis for `seo/research/page-audits/`. |
 | `monthly-and-pages-2026-10-30.md` | 2026-07-13 → 2026-10-28 | Monthly clicks, Sep vs Oct by page, homepage queries, countries. Basis for `seo/research/traffic-sources-2026-10-30.md`. |
+| `mots-cles-clients-2026-12-11.csv` | GSC 2026-09-10 → 12-09 (90 d) and 11-12 → 12-09 (28 d), Morocco | Client-search baseline (MORECO method, plan in `seo/research/seo-plan-moreco-method-2026-12-11.md`): 89 searches with target page, Keyword Planner volume (Morocco), GSC impressions/position, and a live Google check (`hl=fr&gl=ma&pws=0`, top 10 organic). Live check done for the 43 highest-volume rows on 12-11; the other 46 say "à vérifier". Re-check every 2–4 weeks. |
 
 Always end a window ~2 days before the export date. Query-dimension exports are filtered by Google
 for anonymity and will sum to **less** than page totals — that gap is expected, not data loss
