@@ -9,6 +9,61 @@ specific change set, always after a `validate_only` dry run, then re-read to ver
 
 ---
 
+## 2026-12-11 (3) — New ad group "prix-devis" in Creation-site-web (via API, approved)
+
+Why: `2026-12/prix-devis-ad-group-draft-2026-12-11.md` (phrase "prix/devis site web casablanca" mostly matched city searches
+like "creation site web casablanca" and sent them to /tarifs; price searches mixed into a 35-keyword group). /tarifs checked
+on mobile first: fine (CTA above the fold, conversions fire, ~17% contact rate in GA4). Mourad: "yes apply the prix-devis
+ad group". Validate-only OK, applied as one atomic batch, verified via GAQL.
+- **Ad group** `prix-devis` (202678533813), campaign 23813215636, ENABLED, SEARCH_STANDARD, no own bid (campaign Max conv.).
+- **10 EXACT keywords** (all UNDER_REVIEW at creation): prix site web maroc, prix site web casablanca, devis site web
+  casablanca, devis site web maroc, creation site internet moins cher, prix creation site web, prix création site internet,
+  prix site vitrine, tarif site web maroc, tarif creation site web.
+- **RSA** 834449322925 → /tarifs, path tarifs/prix-site-web; H1 pinned: "Prix Site Web dès 2 000 DH" / "Prix Création Site
+  Web Maroc"; 13 more headlines + 4 descriptions (text in the draft file). REVIEW_IN_PROGRESS.
+- **Pending (step 2, already approved):** once the RSA is approved, PAUSE in 196306245539: [prix site web maroc] ~412673114844,
+  "prix site web casablanca" ~2473094045978, "devis site web casablanca" ~2473094046138, [devis site web maroc]
+  ~1651284345496, [creation site internet moins cher] ~922455741988. Until then both copies coexist (no gap).
+- Re-check 2027-01-08: search terms price-only, /tarifs contact rate ≥ 15%, city searches back on /casablanca.
+
+---
+
+## 2026-12-11 (2) — 82 AI-builder negatives (via API, approved)
+
+Why: `2026-12/ai-demand-check-2026-12-11.md` (AI-builder searches are the fastest-growing junk). Mourad: "yes block the
+AI builder searches". Existing negatives checked first (lovable, wix, ia, gratuit, hostinger, framer, durable, website builder
+already on Casa/Rabat/autres-villes). Validate-only OK, applied, verified via GAQL.
+- **PHRASE, on Casablanca, Rabat, Maroc-autres-villes, Marrakech (18 each):** bolt, chatgpt, gemini, replit, base44, manus,
+  dorik, zyro, hocoos, jimdo, godaddy, ai website, ai builder, ai site, with ai, using ai, website generator, site generator.
+- **Marrakech only (+10, catching up with the other campaigns):** lovable, durable, framer, 10web, webflow, page builder,
+  site builder, web builder, website123, hostingersite.
+- Not added on purpose: bare "ai" (would match French "j'ai …"). Not on google-ads-casa.
+
+---
+
+## 2026-12-11 — Qualified lead biddable, 71 DIY negatives, "creation site internet" phrase paused (via API, approved)
+
+Why: `2026-12/strategy-2026-12-11.md` §3–4 (bidding learned from taps only; ≈33% of 14-day spend on DIY searches,
+40% through PHRASE "creation site internet"). Mourad approved the 4 change sets the same day ("apply all four now").
+Validate-only dry run passed for all; first live attempt hit CONCURRENT_MODIFICATION on 2 of 3 batches (sent in parallel,
+atomic → nothing applied), retried one at a time OK. Verified via GAQL after.
+
+- **Conversions:** "Lead Qualifié (OCI) (1)" `conversionActions/7911428583` → **primary**, default value 200 → **400 MAD**.
+  "Contact-from-moudev" `7595036308` default value 100 → **20 MAD**. Goal QUALIFIED_LEAD~WEBSITE set **biddable** at account
+  level and on the 5 enabled campaigns. "Client Signé (OCI Sheets)" unchanged (secondary). Expect a learning period ~1 week;
+  CPA will look lower (good clicks count twice): don't lower tCPA because of it.
+- **71 campaign negatives (PHRASE):** gg sites, edgeone, codepen, neocities, weebly, payhip, xpage, vitrini, divi, meow,
+  site google, wordpress inscription, wordpress studio, plugins wordpress, build 3d, html5, zoning on Casablanca, Rabat,
+  Maroc-autres-villes (17 each) and Marrakech (20: same + codunk, mamounia, naoura). Not on google-ads-casa.
+- **Keywords:** PHRASE "creation site internet" (`~11508562`) **paused** in Casablanca, Rabat, Marrakech. Rabat: EXACT
+  [creation site internet] added (`199203551507~12373482`, under review). Casablanca already had the exact versions.
+  Marrakech: PHRASE "hotel website marrakech" + "site web hôtel marrakech" paused, EXACT versions added
+  (`196674249776~2514115181974`, `~2514115181494`, under review).
+- Re-check 2026-12-18: impressions/clicks Casa + Rabat after the phrase pause (volume drop vs. DIY share), qualified imports
+  counted in "Conversions", new exact keywords approved. Decide on 12-25 whether to restore a narrower phrase keyword.
+
+---
+
 ## 2026-12-06 — Marrakech tCPA 38 → 80, "agence web casablanca" added (via API, approved)
 
 Why: `2026-12/performance-review-2026-12-06.md` §9. Validate-only dry run passed first; verified after.
