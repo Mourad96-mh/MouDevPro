@@ -32,6 +32,18 @@ const FAQ_ITEMS = [
     q: "Le prix d'un site web est-il différent à Casablanca, Rabat ou Marrakech ?",
     a: "Non, mes tarifs sont identiques à Casablanca, Rabat et Marrakech : site vitrine dès 2 000 DH et e-commerce dès 3 000 DH. Je travaille en remote dans tout le Maroc, sans frais de déplacement. Seul le besoin (hôtel, riad, restaurant, e-commerce, application) fait varier le devis — pas la ville.",
   },
+  {
+    q: "Peut-on créer un site web gratuit au Maroc ?",
+    a: "Oui, avec Wix, Canva Sites ou Google Sites, mais le site garde une adresse de la plateforme, affiche sa publicité et se référence mal. Dès qu'il faut un nom de domaine à votre nom ou une boutique, ces outils passent à un abonnement mensuel qui, sur 2 ou 3 ans, coûte souvent autant qu'un site professionnel payé une fois (dès 2 000 DH chez moi, domaine et hébergement inclus la première année).",
+  },
+  {
+    q: "Combien coûte une application web sur mesure au Maroc ?",
+    a: "Une application web (espace client, plateforme de réservation, outil de gestion) se chiffre sur devis, selon le nombre d'écrans, de types d'utilisateurs et d'intégrations. Je conseille de démarrer par une première version limitée aux fonctions indispensables. Je vous envoie un devis gratuit sous 24h après un échange sur vos besoins.",
+  },
+  {
+    q: "Combien de temps faut-il pour créer un site web ?",
+    a: "Je livre un site vitrine ou une boutique en ligne en 7 à 10 jours une fois vos textes et photos reçus. Une application web sur mesure prend de quelques semaines à quelques mois selon le projet ; le délai est écrit dans le devis.",
+  },
 ];
 
 const breadcrumbLd = {

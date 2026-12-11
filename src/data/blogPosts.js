@@ -1,135 +1,231 @@
 export const blogPosts = [
   {
     slug: "prix-site-web-maroc-2026",
-    title: "Combien coûte un site web professionnel au Maroc en 2026 ?",
-    metaTitle: "Prix Site Web Maroc 2026 : dès 2 000 DH | Freelance vs Agence | MouDEV",
-    metaDescription: "Prix site web au Maroc en 2026 : site vitrine dès 2 000 DH, e-commerce dès 3 000 DH. Freelance vs agence — comparaison complète et devis gratuit en 24h.",
+    title: "Combien coûte un site web au Maroc en 2026 ? Prix réels par type de site",
+    metaTitle: "Combien Coûte un Site Web au Maroc en 2026 ? Prix Réels | MouDEV",
+    metaDescription: "Combien coûte un site web au Maroc en 2026 ? Vitrine 2 000 à 15 000 DH, e-commerce 3 000 à 20 000 DH, coûts annuels, pièges du gratuit. Devis gratuit 24h.",
     datePublished: "2026-04-23",
-    dateModified: "2026-04-23",
+    dateModified: "2026-12-11",
     author: "Mourad",
     image: "/web-dev.avif",
-    imageAlt: "Prix création site web Maroc 2026 — tarifs développeur web freelance MouDev",
-    excerpt: "Le prix d'un site web au Maroc varie entre 2 000 et 20 000 DH selon le prestataire et les fonctionnalités. Voici les chiffres réels pour 2026, sans langue de bois.",
-    readTime: "6 min",
-    keywords: ["prix site web maroc", "tarif site web maroc", "coût création site web maroc", "devis site web maroc"],
-    summary: {"text":"Au Maroc, un site web professionnel coûte 2 000 à 4 000 DH chez un développeur freelance qualifié, 5 000 à 15 000 DH dans une agence locale et plus de 10 000 DH dans une agence internationale. Pour un site e-commerce, comptez 3 000 à 12 000 DH selon le catalogue. Un bon devis inclut toujours l'hébergement, le nom de domaine et le certificat SSL.","link":{"to":"/tarifs","text":"Voir mes tarifs détaillés"}},
+    imageAlt: "Combien coûte un site web au Maroc en 2026 — prix site vitrine, e-commerce et application web",
+    excerpt: "Un site web au Maroc coûte entre 2 000 et 15 000 DH pour un site vitrine et entre 3 000 et 20 000 DH pour une boutique en ligne. Voici le détail par type de site, ce qui fait varier le prix et ce que vous paierez après la mise en ligne.",
+    readTime: "8 min",
+    keywords: ["combien coûte un site web au maroc", "prix site web maroc", "prix création site web maroc", "coût site internet maroc", "tarif site web maroc", "création site web maroc pas cher"],
+    summary: {"text":"Au Maroc en 2026, un site vitrine coûte 2 000 à 4 000 DH chez un développeur freelance et 5 000 à 15 000 DH dans une agence. Une boutique en ligne coûte 3 000 à 6 000 DH pour un catalogue simple et jusqu'à 20 000 DH avec des intégrations sur mesure. Une application web se chiffre sur devis. Ajoutez chaque année le renouvellement de l'hébergement et du nom de domaine.","link":{"to":"/tarifs","text":"Voir mes tarifs détaillés"}},
     content: [
       {
         type: "p",
-        text: "Vous souhaitez créer un site web professionnel au Maroc et vous voulez savoir combien ça coûte réellement ? Le prix d'un site web au Maroc en 2026 varie énormément — entre 2 000 DH chez un freelance qualifié et 15 000 DH ou plus dans une agence web. Dans cet article, je vous donne des chiffres concrets, sans langue de bois, pour vous aider à budgétiser votre projet.",
+        text: "Combien coûte un site web au Maroc ? En 2026, comptez 2 000 à 4 000 DH pour un site vitrine chez un développeur freelance, 5 000 à 15 000 DH dans une agence web, et 3 000 à 20 000 DH pour une boutique en ligne selon le nombre de produits et les paiements à intégrer. Le prix dépend surtout de trois choses : le type de site, ce qui est inclus dans le devis, et qui le réalise.",
+      },
+      {
+        type: "p",
+        text: "Je suis développeur web freelance à Casablanca et je reçois chaque semaine la même question. Dans cet article, je vous donne les fourchettes de prix que je constate sur le marché marocain, ce qui les fait varier, les coûts qui arrivent après la mise en ligne et les questions à poser avant de signer un devis.",
       },
       {
         type: "h2",
-        text: "Les facteurs qui influencent le prix d'un site web au Maroc",
-      },
-      {
-        type: "p",
-        text: "Le coût de création d'un site web au Maroc dépend principalement de quatre éléments : le nombre de pages, les fonctionnalités requises (formulaire de contact, boutique en ligne, système de réservation), la technologie choisie (WordPress, React, solution sur mesure) et le type de prestataire (freelance, agence locale, agence internationale).",
-      },
-      {
-        type: "p",
-        text: "Un site vitrine de 5 pages avec formulaire de contact n'a pas le même prix qu'une boutique e-commerce avec 200 produits, intégration CMI et espace client. C'est pourquoi un devis personnalisé reste la seule façon d'obtenir un tarif précis pour votre projet.",
-      },
-      {
-        type: "h2",
-        text: "Prix d'un site vitrine au Maroc en 2026",
-      },
-      {
-        type: "p",
-        text: "Un site vitrine professionnel au Maroc — présentation de votre activité, vos services, vos coordonnées et un formulaire de contact — coûte entre 2 000 et 15 000 DH selon le prestataire.",
+        text: "Le prix d'un site web au Maroc en bref",
       },
       {
         type: "table",
-        headers: ["Type de prestataire", "Prix site vitrine", "Délai"],
+        headers: ["Type de site", "Freelance", "Agence locale", "Délai habituel"],
         rows: [
-          ["Freelance qualifié", "2 000 – 4 000 DH", "7 – 15 jours"],
-          ["Agence locale", "5 000 – 15 000 DH", "1 – 3 mois"],
-          ["Agence internationale", "10 000 DH+", "2 – 4 mois"],
+          ["Site vitrine (5 à 10 pages)", "2 000 – 4 000 DH", "5 000 – 15 000 DH", "1 à 3 semaines"],
+          ["Boutique en ligne simple (jusqu'à 50 produits)", "3 000 – 6 000 DH", "8 000 – 20 000 DH", "2 à 4 semaines"],
+          ["E-commerce avec intégrations (ERP, API, livraison)", "8 000 DH et plus", "20 000 DH et plus", "1 à 3 mois"],
+          ["Application web sur mesure", "Sur devis", "Sur devis", "Selon le projet"],
         ],
       },
       {
         type: "p",
-        text: "Chez MouDevPro, un site vitrine professionnel démarre à 2 000 DH — design sur mesure, jusqu'à 10 pages, SEO technique inclus, hébergement SSD et nom de domaine pour 1 an inclus, livraison en 7 à 10 jours.",
+        text: "Ces fourchettes sont celles que l'on retrouve dans les devis au Maroc pour un site professionnel avec un design personnalisé. Un modèle acheté et rempli en une journée coûte moins cher ; un site avec des fonctions métier (réservation, espace client, calculs) coûte plus cher.",
       },
       {
         type: "h2",
-        text: "Prix d'un site e-commerce au Maroc en 2026",
+        text: "Combien coûte un site vitrine au Maroc ?",
       },
       {
         type: "p",
-        text: "Un site e-commerce — boutique en ligne avec catalogue produits, panier d'achat et paiement sécurisé (CMI, PayPal) — représente un investissement plus conséquent. Comptez entre 3 000 et 20 000 DH au Maroc selon la complexité du projet.",
+        text: "Un site vitrine présente votre activité : accueil, services, à propos, réalisations, contact. C'est le site dont ont besoin la plupart des PME, artisans, cabinets et professions libérales. Au Maroc, il coûte 2 000 à 4 000 DH chez un freelance qualifié et 5 000 à 15 000 DH dans une agence.",
       },
       {
-        type: "table",
-        headers: ["Type de boutique", "Prix estimé", "Délai"],
-        rows: [
-          ["Boutique standard (jusqu'à 50 produits)", "3 000 – 6 000 DH", "7 – 15 jours"],
-          ["Boutique complète (produits illimités)", "5 000 – 12 000 DH", "2 – 4 semaines"],
-          ["E-commerce sur mesure avec API / ERP", "12 000 DH+", "1 – 3 mois"],
-        ],
+        type: "p",
+        text: "Ce qui fait monter le prix d'un site vitrine : le nombre de pages, la rédaction des textes (si vous ne les fournissez pas), les photos, une deuxième ou troisième langue (français, arabe, anglais) et les petites fonctions en plus comme la prise de rendez-vous ou un blog.",
       },
       {
         type: "h2",
-        text: "Freelance vs agence web au Maroc : quelle différence de prix ?",
+        text: "Combien coûte un site e-commerce au Maroc ?",
       },
       {
         type: "p",
-        text: "La différence de prix entre un développeur web freelance et une agence web au Maroc tient essentiellement aux frais de structure. Une agence paie un loyer, des salariés, des commerciaux et des chefs de projet — et répercute ces charges sur votre facture.",
-      },
-      {
-        type: "p",
-        text: "Un freelance développeur web au Maroc n'a pas ces frais fixes. Vous bénéficiez du même niveau de compétence technique, souvent d'un meilleur suivi (contact direct avec la personne qui code votre site), à un prix 40 à 60% moins élevé qu'une agence équivalente.",
-      },
-      {
-        type: "h2",
-        text: "Ce qui doit être inclus dans le prix — sans frais cachés",
-      },
-      {
-        type: "p",
-        text: "Avant de signer avec un prestataire, vérifiez que ces éléments sont inclus dans le tarif annoncé :",
-      },
-      {
-        type: "ul",
-        items: [
-          "Nom de domaine pour 1 an (.ma ou .com)",
-          "Hébergement SSD pendant 1 an",
-          "Certificat SSL (HTTPS — indispensable pour Google)",
-          "Optimisation SEO technique de base (balises title, meta, H1, images)",
-          "Design responsive (mobile, tablette, desktop)",
-          "Formation à la prise en main de votre site",
-          "Support post-livraison (corrections mineures)",
-        ],
-      },
-      {
-        type: "callout",
-        text: "Méfiez-vous des devis très bas qui ne mentionnent pas l'hébergement, le domaine ou le SSL. Ces éléments s'ajoutent souvent en supplément et font grimper la facture finale de 2 000 à 4 000 DH.",
-      },
-      {
-        type: "h2",
-        text: "Ma politique tarifaire : transparence totale",
-      },
-      {
-        type: "p",
-        text: "Chez MouDevPro, je pratique une politique de tarification transparente. Le prix du devis est le prix final — aucun supplément caché en cours de projet. Et surtout : vous payez uniquement après livraison et validation de votre site. Zéro acompte imposé.",
+        text: "Une boutique en ligne demande plus de travail : catalogue, fiches produits, panier, paiement, gestion des commandes et des stocks. Au Maroc, une boutique simple coûte 3 000 à 6 000 DH chez un freelance. Le prix grimpe avec le nombre de produits à saisir, les variantes (tailles, couleurs), le paiement par carte via CMI, et les liaisons avec un logiciel de stock ou une société de livraison.",
       },
       {
         type: "p",
         parts: [
-          "Ces tarifs s'appliquent partout au Maroc et à distance. Que vous cherchiez la ",
-          { text: "création de site web à Rabat", to: "/rabat" },
-          " (Rabat, Salé, Témara), à ",
-          { text: "Casablanca", to: "/casablanca" },
+          "Beaucoup de boutiques marocaines démarrent avec le paiement à la livraison, ce qui évite les frais d'intégration bancaire au lancement. J'explique les options dans mon ",
+          { text: "guide pour créer un site e-commerce au Maroc", to: "/blog/site-ecommerce-maroc-guide" },
+          " et le détail des prix dans l'article sur le ",
+          { text: "prix d'un site e-commerce au Maroc", to: "/blog/prix-site-ecommerce-maroc" },
+          ".",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Combien coûte une application web sur mesure ?",
+      },
+      {
+        type: "p",
+        text: "Une application web (espace client, plateforme de réservation, outil de gestion interne, tableau de bord) n'a pas de prix catalogue : tout dépend du nombre d'écrans, des rôles d'utilisateurs et des intégrations. Le bon réflexe est de commencer par une première version limitée aux fonctions indispensables, puis d'ajouter le reste quand l'outil a prouvé son utilité. Je chiffre ce type de projet après un échange de 20 à 30 minutes sur vos besoins.",
+      },
+      {
+        type: "h2",
+        text: "Ce qui fait varier le prix d'un site web",
+      },
+      {
+        type: "ul",
+        items: [
+          "Le nombre de pages et de langues : chaque page et chaque traduction ajoute du travail de mise en page et de référencement.",
+          "Le design : un modèle adapté coûte moins cher qu'une maquette créée de zéro pour votre marque.",
+          "Les textes et les photos : si vous les fournissez, le prix baisse ; s'il faut les rédiger ou les produire, il monte.",
+          "Les fonctions : réservation, paiement en ligne, espace membre, catalogue filtrable, calculateur de devis.",
+          "Les intégrations : CMI, logiciel de caisse ou de stock, CRM, société de livraison.",
+          "Le référencement : un SEO technique de base devrait être inclus ; une stratégie de contenu suivie est un service à part.",
+          "Le prestataire : une agence répercute ses frais de structure (bureaux, commerciaux, chefs de projet) dans son prix.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Les coûts après la mise en ligne",
+      },
+      {
+        type: "p",
+        text: "Le prix du site n'est pas le seul budget. Chaque année, il faut renouveler le nom de domaine (.ma ou .com) et l'hébergement. Beaucoup de devis incluent la première année, puis le renouvellement est facturé à part : demandez toujours son montant par écrit avant de signer.",
+      },
+      {
+        type: "p",
+        text: "Selon votre besoin, prévoyez aussi la maintenance (mises à jour de sécurité, sauvegardes, petites modifications), l'ajout de nouveaux contenus et, si vous voulez des clients rapidement, un budget publicité. Un site vitrine bien construit demande peu d'entretien ; une boutique en ligne active en demande plus.",
+      },
+      {
+        type: "h2",
+        text: "Site web gratuit au Maroc : ce que ça coûte vraiment",
+      },
+      {
+        type: "p",
+        text: "Wix, Canva Sites, Google Sites ou Odoo permettent de créer un site gratuitement. C'est une bonne solution pour tester une idée ou avoir une page de présentation en quelques heures. Mais le gratuit a des limites : une adresse du type monsite.wixsite.com au lieu de votre propre nom de domaine, de la publicité de la plateforme sur votre site, peu de contrôle sur le référencement, et des formules payantes mensuelles dès que vous voulez un domaine, une boutique ou retirer la publicité.",
+      },
+      {
+        type: "p",
+        parts: [
+          "Sur deux ou trois ans, un abonnement mensuel coûte souvent autant qu'un site professionnel payé une fois. J'ai comparé les deux options en détail dans l'article ",
+          { text: "créer son site soi-même ou passer par un développeur", to: "/blog/creer-site-web-soi-meme-ou-developpeur" },
+          ".",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Freelance ou agence : pourquoi une telle différence de prix ?",
+      },
+      {
+        type: "p",
+        text: "La différence ne vient pas de la technique : un bon freelance utilise les mêmes outils qu'une agence (WordPress, WooCommerce, React). Elle vient des frais de structure. Une agence paie des bureaux, des commerciaux et des chefs de projet, et ces frais se retrouvent dans votre facture. Avec un freelance, vous parlez directement avec la personne qui crée votre site, sans intermédiaire.",
+      },
+      {
+        type: "p",
+        parts: [
+          "Une agence reste un bon choix pour un très gros projet qui demande une équipe complète en parallèle. Pour un site vitrine ou une boutique en ligne de PME, un freelance expérimenté livre la même qualité, plus vite et moins cher. Je détaille comment faire le bon choix dans ",
+          { text: "comment choisir un développeur web au Maroc", to: "/blog/choisir-developpeur-web-freelance-maroc" },
+          ".",
+        ],
+      },
+      {
+        type: "h2",
+        text: "5 questions à poser avant de signer un devis",
+      },
+      {
+        type: "ul",
+        items: [
+          "Le nom de domaine et l'hébergement sont-ils inclus, et combien coûte leur renouvellement ?",
+          "Le domaine sera-t-il à mon nom, et est-ce que je récupère tous les accès à la fin ?",
+          "Combien de pages, de langues et de modifications sont comprises dans le prix ?",
+          "Quand dois-je payer : acompte, paiement par étapes ou après livraison ?",
+          "Que se passe-t-il après la mise en ligne : corrections, formation, support ?",
+        ],
+      },
+      {
+        type: "callout",
+        text: "Méfiez-vous d'un devis très bas qui ne parle ni d'hébergement, ni de nom de domaine, ni de certificat SSL. Ces éléments reviennent ensuite en supplément, et la facture finale n'a plus rien à voir avec le prix annoncé.",
+      },
+      {
+        type: "h2",
+        text: "Mes tarifs : transparents et payés après livraison",
+      },
+      {
+        type: "p",
+        text: "Chez MouDevPro, un site vitrine démarre à 2 000 DH et une boutique en ligne à 3 000 DH. Le nom de domaine, l'hébergement et le certificat SSL sont inclus la première année, le SEO technique aussi, et je livre en 7 à 10 jours. Vous payez après livraison et validation de votre site : pas d'acompte imposé. Le prix du devis est le prix final.",
+      },
+      {
+        type: "p",
+        parts: [
+          "Mes tarifs sont les mêmes partout au Maroc. Que vous cherchiez une ",
+          { text: "création de site web à Casablanca", to: "/casablanca" },
+          ", à ",
+          { text: "Rabat", to: "/rabat" },
           " ou à ",
           { text: "Marrakech", to: "/marrakech" },
-          ", consultez mes ",
-          { text: "tarifs détaillés et transparents", to: "/tarifs" },
-          " pour le détail de chaque pack.",
+          ", le détail de chaque formule est sur ma page ",
+          { text: "prix création site web Maroc", to: "/tarifs" },
+          ".",
         ],
       },
       {
         type: "cta",
         text: "Voir les tarifs détaillés →",
         to: "/tarifs",
+      },
+      {
+        type: "h2",
+        text: "FAQ : le prix d'un site web au Maroc",
+      },
+      {
+        type: "h3",
+        text: "Combien coûte un site web au Maroc en 2026 ?",
+      },
+      {
+        type: "p",
+        text: "Un site vitrine coûte 2 000 à 4 000 DH chez un développeur freelance et 5 000 à 15 000 DH dans une agence. Une boutique en ligne coûte 3 000 à 6 000 DH pour un catalogue simple et jusqu'à 20 000 DH avec des intégrations sur mesure. Une application web se chiffre sur devis.",
+      },
+      {
+        type: "h3",
+        text: "Peut-on créer un site web gratuit au Maroc ?",
+      },
+      {
+        type: "p",
+        text: "Oui, avec Wix, Canva Sites ou Google Sites, mais avec une adresse de la plateforme, de la publicité et peu de contrôle sur le référencement. Dès qu'il faut un nom de domaine à votre nom ou une boutique, ces outils passent à un abonnement mensuel.",
+      },
+      {
+        type: "h3",
+        text: "Combien de temps faut-il pour créer un site web ?",
+      },
+      {
+        type: "p",
+        text: "Comptez 1 à 3 semaines pour un site vitrine et 2 à 4 semaines pour une boutique en ligne simple. Je livre la plupart des sites vitrines et e-commerce en 7 à 10 jours une fois les textes et les photos reçus.",
+      },
+      {
+        type: "h3",
+        text: "Le prix d'un site web change-t-il selon la ville au Maroc ?",
+      },
+      {
+        type: "p",
+        text: "Non, pas chez un freelance qui travaille à distance. Mes tarifs sont identiques à Casablanca, Rabat, Marrakech, Tanger ou Agadir. C'est le besoin (vitrine, boutique, réservation, application) qui fait varier le devis, pas la ville.",
+      },
+      {
+        type: "h3",
+        text: "Faut-il payer un acompte pour créer un site web ?",
+      },
+      {
+        type: "p",
+        text: "Beaucoup de prestataires demandent 30 à 50 % d'acompte. Chez moi, vous payez après livraison et validation du site, sans acompte imposé.",
       },
       {
         type: "cta",

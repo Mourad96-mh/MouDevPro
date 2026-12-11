@@ -50,6 +50,10 @@ const FAQ_ITEMS = [
     a: "Oui. J'intègre des systèmes de réservation directe (Cloudbeds, Lodgify ou solution sur mesure) pour réduire vos commissions Booking.com et Airbnb. Vos clients réservent directement sur votre site, vous économisez 15 à 25% de commission.",
   },
   {
+    q: "Combien coûte un site web pour un restaurant à Marrakech ?",
+    a: "Un site vitrine pour restaurant à Marrakech démarre à 2 000 DH : menu en ligne, photos, horaires, plan d'accès, réservation par WhatsApp ou formulaire, en français et en anglais pour les touristes. La commande en ligne avec paiement se chiffre sur devis. Devis gratuit sous 24h.",
+  },
+  {
     q: "Mon site sera-t-il en anglais et en français ?",
     a: "Absolument. Je crée des sites multilingues français, anglais et arabe — indispensable pour les établissements touristiques de Marrakech qui accueillent une clientèle internationale. Le SEO est optimisé dans chaque langue.",
   },
