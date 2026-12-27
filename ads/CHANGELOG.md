@@ -9,6 +9,38 @@ specific change set, always after a `validate_only` dry run, then re-read to ver
 
 ---
 
+## 2026-12-27 (2) — Casablanca: 6 DIY e-commerce negatives, 5 old price keywords paused (via API, approved)
+
+Why: Dec 12–26, ~113 of 650 MAD went to DIY/platform searches in the E-commerce ad group (builder store, wordpress products,
+storeep, alibaba…) with 0 contacts. Price keywords: step 2 planned on 12-11 (3), RSA 834449322925 and its 10 keywords now
+APPROVED. Mourad: "yes apply those two". Validate-only OK, applied one batch at a time, verified via GAQL.
+- **Campaign negatives** (23813215636): PHRASE builder store (`~364309625677`), website store (`~37625582`), storeep
+  (`~2394588034534`), wordpress products (`~471951747785`); EXACT woocommerce wordpress (`~63563963314`), wordpress
+  woocommerce (`~59808762629`). The last two are exact so "développeur wordpress woocommerce …" can still match.
+- **Paused** in 196306245539 (now only in `prix-devis`): [prix site web maroc], "prix site web casablanca",
+  "devis site web casablanca", [devis site web maroc], [creation site internet moins cher].
+- Not changed: phrase "creation site e-commerce" (14 clicks, 145 MAD, 0 conv. Dec 12–26) → decide on 01-08.
+- Rollback: re-enable the 5 keywords, remove the 6 negatives.
+- Re-check 2027-01-08: price searches served by prix-devis → /tarifs, DIY share in E-commerce, Casa impressions.
+
+---
+
+## 2026-12-27 — Marrakech: tourist searches blocked, riad keyword phrase → exact (via API, approved)
+
+Why: Dec 12–26, ~150 of 538 MAD (28%) went to hotel/riad guest searches (riad marrakech 73, riad deluxe marrakech 26,
+hotel marrakech 23, hotel in marrakech 18, riad mabrouk marrakech 10) with 0 contacts; auction insights showed booking.com
+(32% IS), airbnb.com (13%) and hotels.com as "competitors". Mourad: "go ahead". Validate-only OK, applied one batch at a
+time, verified via GAQL.
+- **Keywords** (ad group 196674249776): PHRASE "site web riad marrakech" (`~2473094046858`: 8 clicks, 127 MAD, 1 conv.
+  Dec 12–26) **paused**; EXACT [site web riad marrakech] added (`~2518481268873`) → /marrakech.
+- **Campaign negatives, EXACT** (campaign 23821500404): hotel marrakech (`~98884303`), riad deluxe marrakech
+  (`~416377879593`), riad mabrouk marrakech (`~28012258238`). Exact on purpose: a phrase negative "riad marrakech" would
+  block "site web riad marrakech" too.
+- Rollback: re-enable the phrase keyword, pause the exact one, remove the 3 negatives.
+- Re-check 2027-01-08: no more hotel/riad guest searches (exact close variants can still leak), booking.com share down.
+
+---
+
 ## 2026-12-11 (4) — Portfolio bid strategy for Casa + Rabat + Marrakech (via API, approved)
 
 Why: `2026-12/structure-benchmark-2026-12-11.md` §3.3 (Rabat ~17 and Marrakech ~1 conv./month are too thin to learn alone;
