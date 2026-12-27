@@ -9,6 +9,23 @@ specific change set, always after a `validate_only` dry run, then re-read to ver
 
 ---
 
+## 2026-12-27 (3) — 7 negatives removed: they blocked likely buyers (via API, approved)
+
+Why: review of all negatives against search terms with clicks, May 1 → Dec 26 (visible terms only). Mourad: "go ahead".
+Validate-only OK, applied one batch at a time, verified via GAQL.
+- **Removed, Casablanca:** EXACT wordpress woocommerce (added by mistake the same day in (2): only 2 weeks had been checked;
+  12 clicks, 159 MAD, 5 contacts since May). EXACT woocommerce wordpress stays (0 contacts).
+- **Removed, Casablanca + Rabat + Maroc-autres-villes:** EXACT site internet (brought a qualified lead in Marrakech 12-14).
+- **Removed, google-ads-casa › Ad group 1:** PHRASE marketing digital, agence marketing, agence de marketing. They routed
+  searches to ad group "Marketing digital Casablanca", now paused, and blocked the group's own keyword
+  "marketing digital casablanca" (signed client, click 12-12, via a close variant).
+- Rollback: re-add the 7 negatives. Watch google-ads-casa spend (Max clicks, 100 MAD/day): more marketing searches expected.
+- **Not changed, planned test on 2027-01-08 (needs approval):** remove PHRASE créer + creer in Casablanca only, keep comment /
+  gratuit. Since May (Casa, Rabat, Marrakech): créer/creer terms 83.5 contacts at 46 MAD, [site web] 34 at 63 MAD, unblocked
+  terms 175 at 81 MAD. Contacts are taps; qualified leads only tracked since 11-19, so judge the test on qualified leads.
+
+---
+
 ## 2026-12-27 (2) — Casablanca: 6 DIY e-commerce negatives, 5 old price keywords paused (via API, approved)
 
 Why: Dec 12–26, ~113 of 650 MAD went to DIY/platform searches in the E-commerce ad group (builder store, wordpress products,
